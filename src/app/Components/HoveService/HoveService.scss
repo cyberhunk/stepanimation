@@ -1,0 +1,368 @@
+.what-we-do {
+  padding: 4rem 5rem;
+}
+
+.what-we-container {
+  overflow: scroll;
+  scrollbar-width: none;
+
+  .what-we-do-cards {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    margin: 2.5rem auto;
+
+    .what-we-do-card {
+      position: relative;
+      width: 10rem;
+      height: 29.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      align-items: center;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 2rem;
+      // background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+      background: linear-gradient(
+        to right,
+        rgba(30, 58, 138, 0.9),
+        rgba(23, 37, 84, 0.9)
+      );
+
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 14rem;
+        height: 10rem;
+        // background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+        background: linear-gradient(
+          to right,
+          rgba(30, 58, 138, 0.9),
+          rgba(23, 37, 84, 0.9)
+        );
+
+        border-radius: 50%;
+        filter: blur(40px);
+        opacity: 0.6;
+      }
+
+      //   &::after {
+      //     content: "";
+      //     position: absolute;
+      //     inset: 0;
+      //     border-radius: 0.75rem;
+      //     padding: 1px;
+      //     background: linear-gradient(
+      //       145deg,
+      //       rgba(255, 255, 255, 0.3),
+      //       rgba(255, 255, 255, 0.1)
+      //     );
+      //     background: linear-gradient(
+      //       to right,
+      //       rgba(30, 58, 138, 0.9),
+      //       rgba(23, 37, 84, 0.9)
+      //     );
+
+      //     -webkit-mask-composite: xor;
+      //     mask-composite: exclude;
+      //     opacity: 0;
+      //     transition: opacity 0.5s ease;
+      //   }
+
+      .card-number {
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        
+        font-size: 2.9rem;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.1);
+        line-height: 1;
+        transition: all 0.5s ease;
+      }
+
+      .what-we-do-card-desc {
+        color: rgba(255, 255, 255, 0.9);
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        // font-family: "Inria Sans";
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.6;
+        letter-spacing: 0.01em;
+        opacity: 0;
+        width: 19rem;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .what-we-do-card-title {
+        color: #fff;
+        text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        // font-family: Inter;
+        font-size: 1.9rem;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -0.02em;
+        transform: rotate(-90deg);
+        margin-top: 10rem;
+        opacity: 0.8;
+        white-space: nowrap;
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+       
+      }
+
+      .what-we-do-card-button {
+        // margin: auto;
+        color: rgba(255, 255, 255, 0.7);
+        text-align: center;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: normal;
+        margin-top: 20px;
+        position: relative;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.5rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: all 0.3s ease;
+        position: absolute;
+        bottom: 0px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 0 2.3rem;
+        width: fit-content;
+      
+       
+       
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.1);
+          border-color: rgba(255, 255, 255, 0.3);
+          color: #fff;
+        }
+
+        .what-we-do-icon {
+          flex-shrink: 0;
+          aspect-ratio: 30/31;
+          position: absolute;
+          left: 50%;
+          transform: translate(-50%);
+          transition: all 0.3s ease;
+        }
+
+        span {
+          opacity: 0;
+          transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+      }
+
+      .what-we-do-divider {
+        width: 16.43938rem;
+        height: 1px;
+        // background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        background: linear-gradient(
+          to right,
+          rgba(30, 58, 138, 0.9),
+          rgba(23, 37, 84, 0.9)
+        );
+
+        border: none;
+        opacity: 0;
+        transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      // ---------- First card default expanded ----------
+      &:first-child {
+        width: 23rem;
+        z-index: 1;
+        // background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.08) 100%);
+        background: linear-gradient(
+          to right,
+          rgba(30, 58, 138, 0.9),
+          rgba(23, 37, 84, 0.9)
+        );
+
+        // box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+
+        &::after {
+          opacity: 1;
+        }
+
+        .card-number {
+          font-size: 4rem;
+          color: rgba(255, 255, 255, 0.15);
+        }
+
+        .what-we-do-card-desc {
+          opacity: 1;
+        }
+
+        .what-we-do-card-title {
+          font-size: 2.5rem;
+          transform: rotate(0deg);
+          margin-top: 1rem;
+          width: 100%;
+        }
+
+        .what-we-do-card-button span {
+          opacity: 1;
+          width: 100px;
+        }
+
+        .what-we-do-divider {
+          opacity: 1;
+        }
+
+
+      
+
+        .what-we-do-card-button .what-we-do-icon {
+          position: static;
+         
+        }
+      }
+
+      // ---------- Hover effect on each card ----------
+      &:hover {
+        width: 23rem;
+        z-index: 2;
+        // background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.08) 100%);
+        background: linear-gradient(
+          to right,
+          rgba(30, 58, 138, 0.9),
+          rgba(23, 37, 84, 0.9)
+        );
+
+        // box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+        transform: translateY(-5px);
+
+        &::after {
+          opacity: 1;
+        }
+
+        .card-number {
+          font-size: 4rem;
+          color: rgba(255, 255, 255, 0.15);
+        }
+
+        .what-we-do-card-desc {
+          opacity: 1;
+        }
+
+        .what-we-do-card-title {
+          font-size: 2.5rem;
+          transform: rotate(0);
+          margin-top: 1rem;
+          width: 100%;
+        }
+
+        .what-we-do-card-button {
+          .what-we-do-icon {
+            position: static;
+          }
+
+          span {
+            opacity: 1;
+            width: 100px;
+          }
+        }
+
+        .what-we-do-divider {
+          opacity: 1;
+        }
+      }
+    }
+
+    // ---------- Collapse first card only when hovering other cards ----------
+    &:hover {
+      .what-we-do-card:first-child:not(:hover) {
+        width: 10rem;
+        transform: translateY(0);
+        z-index: 0;
+        // background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+        background: linear-gradient(
+          to right,
+          rgba(30, 58, 138, 0.9),
+          rgba(23, 37, 84, 0.9)
+        );
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+        &::after {
+          opacity: 0;
+        }
+
+        .card-number {
+          font-size: 2.9rem;
+          color: rgba(255, 255, 255, 0.1);
+        }
+
+        .what-we-do-card-desc {
+          opacity: 0;
+        }
+
+        .what-we-do-card-title {
+          font-size: 1.9rem;
+          transform: rotate(-90deg);
+          margin-top: 12rem;
+          white-space: nowrap;
+        }
+
+        .what-we-do-card-button span {
+          opacity: 0;
+          width: fit-content;
+        }
+
+        .what-we-do-divider {
+          opacity: 0;
+        }
+        // .what-we-do-card-button {
+        // //   bottom: 40px;
+        // }
+
+        .what-we-do-card-button .what-we-do-icon {
+          position: absolute;
+          left: 50%;
+          transform: translate(-50%);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1120px) {
+  .what-we-do {
+    padding: 0rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .what-we-do {
+    padding: 4rem 0rem;
+
+    br {
+      display: block;
+    }
+
+    .what-we-do-cards {
+      margin: 2.5rem 0;
+      padding: 0;
+    }
+
+    .what-we-do-title,
+    .what-we-do-para {
+      padding: 0rem 2rem;
+    }
+  }
+}

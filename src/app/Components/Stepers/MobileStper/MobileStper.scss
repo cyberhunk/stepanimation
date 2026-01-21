@@ -1,0 +1,66 @@
+.cd {
+  margin: auto;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  padding-top: 15px;
+  width: fit-content;
+  h3 {
+    line-height: 100%;
+  }
+  p {
+    color: black;
+    font-size: 1rem;
+  }
+
+  &:hover {
+    .nm {
+      color: #da4a43;
+    }
+  }
+}
+#stepshow {
+  display: none;
+}
+
+@media (max-width: 990px) {
+  #stepshow {
+    margin-top: 40px;
+    padding: 0;
+    br {
+      display: none;
+    }
+    .stephead {
+    }
+    .stephead,
+    .steppara {
+      br {
+        display: none;
+      }
+    }
+    display: block;
+  }
+}
+@media (max-width: 490px) {
+  #stepshow {
+    margin-top: 40px;
+    padding: 0px;
+    br {
+      display: none;
+    }
+    .cd {
+      padding: 20px;
+      margin-left: 0px;
+      .pd {
+        padding: 15px;
+      }
+    }
+    .stephead,
+    .steppara {
+      br {
+        display: none;
+      }
+    }
+    display: block;
+  }
+}
