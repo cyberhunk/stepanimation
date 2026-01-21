@@ -1,3 +1,7 @@
+<img width="1920" height="2700" alt="screencapture-localhost-3000-2026-01-21-23_14_33" src="https://github.com/user-attachments/assets/7c657c37-bda7-4392-87fe-a52e7d960996" />
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
